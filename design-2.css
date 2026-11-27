@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+
+/* Universal resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+li {
+  list-style: none;
+  text-decoration: none;
+}
+/* Page-wide settings */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #52525b;
+  line-height: 1.6;
+}
+/* Main Parent container settings */
+section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 16px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/*------ Top row --------------------------*/
+.row-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  height: 600px;
+}
+/* Top row's immediate children */
+.content,
+.image-left,
+.image-right {
+  width: calc(30% - 20px);
+  height: auto;
+}
+/* First Card in Row 1 */
+.row-1 .content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+}
+.content h1 {
+  color: #09090b;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.content p {
+  width: 80%;
+  color: #52525b;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+.content button {
+  padding: 14px 28px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  background-color: #09090b;
+  border: none;
+}
+/* Top row image-left settings */
+.image-left {
+  margin-top: -75px;
+}
+.image-right {
+  margin-bottom: -100px;
+}
+/* Image container resizing */
+.image-left img,
+.image-right img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+/*------------ Bottom row -------------------------*/
+.row-2 {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  height: 600px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: calc(30% - 20px);
+  height: 75%;
+}
+.card h2 {
+  font-size: 36px;
+  font-weight: 700px;
+}
+
+.card .pic {
+  width: 100%;
+  height: 100%;
+}
+.card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+#capital {
+  text-transform: uppercase;
+}
